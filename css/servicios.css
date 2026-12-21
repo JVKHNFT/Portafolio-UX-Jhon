@@ -29,6 +29,7 @@
 .pliegue summary:hover { color: var(--violeta); }
 .mas { flex: none; width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; transition: transform var(--m-medio) var(--curva-salida); }
 .pliegue[open] .mas { transform: rotate(45deg); }
+.pliegue-cuerpo { overflow: hidden; }
 .pliegue-cuerpo > p { max-width: 58ch; padding-bottom: var(--e-4); color: var(--tinta-2); text-wrap: pretty; }
 
 @media (min-width: 40rem) {
@@ -40,3 +41,8 @@
 .srv-casos-titulo { margin-top: var(--e-7); font-weight: 400; }
 .srv-casos-titulo + .srv-casos { margin-top: var(--e-4); }
 .srv-portada h1 { font-size: var(--t-portada); line-height: 1.04; letter-spacing: -.035em; max-width: 14em; }
+@media (prefers-reduced-motion: no-preference) {
+  .con-js .srv-portada :is(h1, .entrada, .sis-etiqueta) { opacity: 0; animation: srv-mostrar 0s 2.5s forwards; }
+  .con-js .srv-portada.lista :is(h1, .entrada, .sis-etiqueta) { opacity: 1; animation: none; }
+}
+@keyframes srv-mostrar { to { opacity: 1; } }

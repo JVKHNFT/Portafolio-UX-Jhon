@@ -57,6 +57,7 @@ button, input, textarea { font: inherit; color: inherit; }
 .cabecera-fija { transition: transform var(--m-medio) var(--curva-salida), background-color var(--m-rapido); }
 .con-js .cabecera-fija:not(.con-fondo) { background-color: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
 .cabecera-fija.escondida { transform: translateY(-101%); }
+@media (hover: none), (pointer: coarse) { .cabecera-fija { background: color-mix(in srgb, var(--papel) 96%, transparent); backdrop-filter: none; -webkit-backdrop-filter: none; } }
 .con-menu .cabecera-fija { background: none; backdrop-filter: none; -webkit-backdrop-filter: none; }
 .marca { display: flex; }
 .marca .isotipo, .marca img { width: 4.2rem; height: auto; }

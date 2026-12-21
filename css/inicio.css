@@ -58,7 +58,9 @@
 @property --abre { syntax: "<length>"; inherits: false; initial-value: 0px; }
 .lamina-foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .lamina-tapa { --x: -100px; --y: -100px; position: absolute; inset: 0; background: var(--tinta); -webkit-mask: radial-gradient(circle var(--abre) at var(--x) var(--y), transparent calc(100% - 1px), #000 100%); mask: radial-gradient(circle var(--abre) at var(--x) var(--y), transparent calc(100% - 1px), #000 100%); transition: --abre var(--m-rapido) var(--curva-salida); }
-.lamina-tapa canvas { display: block; width: 100%; height: 100%; }
+.lamina-tapa { overflow: hidden; }
+.lamina-tapa canvas { display: block; width: 100%; }
+@media (hover: none), (pointer: coarse) { .lamina-tapa { -webkit-mask: none; mask: none; transition: none; } }
 .lamina-tapada .lamina-texto { position: relative; }
 .lamina-tapada.descubre .lamina-tapa { --abre: 140px; }
 @media (prefers-reduced-motion: reduce) { .lamina-tapa { transition: none; } }

@@ -73,10 +73,10 @@
   botones.forEach((b, i) => b.addEventListener('click', () => llevar(i)));
   laminas.forEach((l, i) => l.addEventListener('focusin', () => { if (vivo && i !== destino) requestAnimationFrame(() => llevar(i)); }));
   addEventListener('scroll', mirar, { passive: true });
-  let ancho = innerWidth, altura = innerHeight;
+  let ancho = innerWidth;
   addEventListener('resize', () => {
-    if (innerWidth === ancho && Math.abs(innerHeight - altura) < 120) return;
-    ancho = innerWidth; altura = innerHeight; ajustar(); mirar();
+    if (innerWidth === ancho) return;
+    ancho = innerWidth; ajustar(); mirar();
   });
   quieto.addEventListener('change', ajustar);
   document.fonts.ready.then(ajustar);

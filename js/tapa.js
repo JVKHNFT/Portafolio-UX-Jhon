@@ -33,9 +33,12 @@
     const lienzo = document.createElement('canvas'), ctx = lienzo.getContext('2d');
     tapa.append(lienzo);
 
+    let hecho = { w: 0, h: 0 };
     function dibujar() {
-      const { width: w, height: h } = tapa.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2);
-      if (!w || !h) return;
+      const caja = tapa.getBoundingClientRect(), w = caja.width, h = Math.max(caja.height, innerHeight, screen.height || 0), d = Math.min(devicePixelRatio || 1, 2);
+      if (!w || !caja.height || (Math.abs(w - hecho.w) < 1 && caja.height <= hecho.h)) return;
+      hecho = { w, h };
+      lienzo.style.height = `${h}px`;
       lienzo.width = Math.round(w * d); lienzo.height = Math.round(h * d);
       ctx.setTransform(d, 0, 0, d, 0, 0);
       const r = azar(n * 977 + 13);

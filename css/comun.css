@@ -43,6 +43,7 @@ html:not(.con-js) .subir { visibility: visible; opacity: 1; transform: none; }
 .subir svg { width: 1.5rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 .con-js .pie-legal { padding-right: 4.5rem; }
 .pie-legal { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 var(--e-5); margin-top: clamp(2rem, 4vw, 4rem); }
+.pie-legal-enlaces { display: flex; flex-wrap: wrap; gap: 0 var(--e-5); }
 .pie-legal a { display: inline-flex; align-items: center; min-height: var(--toque); color: inherit; text-underline-offset: .2em; }
 
 @media (min-width: 48rem) {

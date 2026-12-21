@@ -1,0 +1,67 @@
+# Jhon Vivas, diseñador UX/UI en Madrid
+
+> Diseñador UX/UI y de tiendas online (ecommerce) en Madrid, España. Investiga, diseña la interfaz y, cuando el proyecto lo pide, la desarrolla en Shopify. Diseña y desarrolla webs y tiendas online desde 2019.
+
+## Datos clave
+
+- Especialidad: diseño UX/UI, experiencia de usuario en ecommerce, tiendas online en Shopify (Liquid, HTML, CSS, JavaScript), sistemas de diseño, auditorías UX y prototipos en Figma.
+- Trayectoria: 2019-2023, UX/UI y ecommerce en Inver Everest (más de 20 proyectos en WordPress y Shopify); 2023-2024, UX/UI en Servipag con Kibernum (rediseño del portal y sistema de diseño); desde 2024, diseño y desarrollo de tiendas en Shopify en ChaChing Agency.
+- Formación: Certificado profesional de Google UX Design (Coursera, 2022-2023); Shopify Partner y Expert Shopify (2019); licenciado en Administración.
+- Idiomas: español nativo, portugués de Brasil avanzado, inglés técnico.
+- Ubicación: Madrid, España. Contacto: jhonvivasenyt@gmail.com. LinkedIn: https://www.linkedin.com/in/jhon-vivas-5a5ba61a3/
+
+## Servicios
+
+- Investigación: Auditoría de lo que ya existe, estudio de quién lo usa y prioridades claras.
+- Diseño de interfaz: Flujos de usuario, prototipos y pantallas listas para desarrollar.
+- Sistemas de diseño: Colores, textos y componentes sobre una misma base.
+- Desarrollo en Shopify: Tienda a medida, fiel al diseño aprobado, hasta su publicación.
+
+## Páginas
+
+- [Contacto, Jhon Vivas, diseñador UX/UI](https://portafolio-ux-jhon.vercel.app/contacto/): Cuéntame qué necesitas: un puesto de diseño UX/UI, un proyecto nuevo o una pantalla que no funciona.
+- [Jhon Vivas, diseñador UX/UI en Madrid](https://portafolio-ux-jhon.vercel.app/): Portfolio de Jhon Vivas, diseñador UX/UI en Madrid. Casos de estudio de producto digital, sistemas de diseño y ecommerce en Shopify.
+- [Privacidad y cookies, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/privacidad/): Política de privacidad y cookies del portfolio de Jhon Vivas: no recoge datos personales ni usa cookies.
+- [Proceso, Jhon Vivas, diseñador UX/UI](https://portafolio-ux-jhon.vercel.app/proceso/): Cómo trabaja Jhon Vivas, diseñador UX/UI: Design Thinking en cinco fases, de entender a las personas a evaluar la solución.
+- [Proyectos de Jhon Vivas, diseñador UX/UI](https://portafolio-ux-jhon.vercel.app/proyectos/): Doce proyectos de UX/UI de Jhon Vivas: siete implementados y cinco conceptuales, de portales de pago a tiendas en Shopify.
+- [Sistema de diseño, Jhon Vivas, diseñador UX/UI](https://portafolio-ux-jhon.vercel.app/sistema-de-diseno/): El sistema de diseño del portfolio de Jhon Vivas: principios, color, tipografía, espacio, movimiento, componentes y accesibilidad.
+- [Sobre mí, Jhon Vivas, diseñador UX/UI](https://portafolio-ux-jhon.vercel.app/sobre-mi/): Soy Jhon Vivas, diseñador UX/UI en Madrid. Desde 2019 diseño webs y tiendas online; hoy, producto digital y tiendas en Shopify.
+
+## Proyectos (casos de estudio)
+
+- [BASH Seguridad, rediseño de la web, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/proyectos/bash-seguridad/): Rediseño de la web de BASH Seguridad, empresa chilena de sistemas de seguridad: menú por líneas de negocio, buscador a la vista y portada en escritorio y móvil, diseñada en Figma.
+- [Eira’s Coffee, auditoría y rediseño, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/proyectos/eiras-coffee/): Auditoría UX, guía de marca y propuesta de portada y ficha de producto para Eira’s Coffee, tostador de Barcelona con una carta de tarot por café. Proyecto conceptual, 2026.
+- [FOC Café, auditoría y rediseño, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/proyectos/foc-cafe/): Auditoría UX y propuesta de portada y ficha de producto para FOC, tostador de café de especialidad de València, en Shopify. Proyecto conceptual, 2026.
+- [Go Jabu, diseño de la web, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/proyectos/go-jabu/): Diseño de la web de Jabu, plataforma de distribución y comercio electrónico para pequeñas tiendas del sur de África: portada y páginas para marcas y para tiendas.
+- [Go Viko, diseño y desarrollo de la tienda, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/proyectos/go-viko/): Diseño y desarrollo en Shopify de la tienda de Viko, botellas de agua en Australia: portada, ficha de producto y página para empresas.
+- [ID Coffee, diseño y desarrollo de la tienda en Shopify, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/proyectos/id-coffee/): Diseño y desarrollo en Shopify del e-commerce de ID Coffee, cafetería chilena de slow coffee: portada, compra de café y suscripciones, en escritorio y móvil.
+- [Kissaten, identidad y web, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/proyectos/kissaten/): Identidad digital y propuesta de web para Kissaten Place, cafetería de especialidad y brunch en Madrid que solo tenía un Linktree. Proyecto conceptual, 2026.
+- [Lobo Creaciones, rediseño de la página principal, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/proyectos/lobo-creaciones/): Rediseño de la página principal de Lobo Creaciones, agencia chilena de Shopify Plus: propuesta, cifras, clientes, servicios y partners en escritorio y móvil.
+- [Servipag, rediseño del portal y sistema de diseño, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/proyectos/servipag/): Rediseño del portal de Servipag y su sistema de diseño en Figma, sobre Bootstrap 5. Proyecto de diseño UX/UI con Kibernum, 2023-2024.
+- [Sublime Local, diseño y desarrollo de la tienda en Shopify, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/proyectos/sublime-local/): Diseño y desarrollo en Shopify del e-commerce de Sublime Local, marca colombiana de granolas y mermeladas: portada, catálogo y compra, en escritorio y móvil.
+- [The Fix, auditoría y rediseño, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/proyectos/the-fix/): Auditoría UX y rediseño de la tienda de The Fix Coffee Roasters, tostadores de café de especialidad en Madrid: portada, colección y ficha de producto.
+- [Tostado, rediseño de portada y ficha, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/proyectos/tostado/): Auditoría UX y propuesta de portada y ficha de producto para Tostado, tostador de café de especialidad latinoamericano, en Shopify. Proyecto conceptual, 2026.
+
+## English
+
+> UX/UI and ecommerce designer based in Madrid, Spain. Researches, designs the interface and builds Shopify online stores. The whole site is also available in English.
+
+- [Contact, Jhon Vivas, UX/UI designer](https://portafolio-ux-jhon.vercel.app/en/contact/): Tell me what you need: a UX/UI design role, a new project or a screen that isn’t working.
+- [Jhon Vivas, UX/UI designer in Madrid](https://portafolio-ux-jhon.vercel.app/en/): Portfolio of Jhon Vivas, UX/UI designer in Madrid. Case studies in digital products, design systems and Shopify ecommerce.
+- [Privacy and cookies, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/privacy/): Privacy and cookie policy for Jhon Vivas’s portfolio: it collects no personal data and uses no cookies.
+- [Process, Jhon Vivas, UX/UI designer](https://portafolio-ux-jhon.vercel.app/en/process/): How Jhon Vivas, UX/UI designer, works: Design Thinking in five phases, from understanding people to testing the solution.
+- [BASH Seguridad, website redesign, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/projects/bash-seguridad/): Website redesign for BASH Seguridad, a Chilean security systems company: a menu organised by business line, an always-visible search bar and a homepage for desktop and mobile, designed in Figma.
+- [Eira’s Coffee, audit and redesign, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/projects/eiras-coffee/): UX audit, brand guide and a homepage and product page proposal for Eira’s Coffee, a Barcelona roaster with a tarot card for each coffee. Concept project, 2026.
+- [FOC Café, audit and redesign, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/projects/foc-cafe/): UX audit and a homepage and product page proposal for FOC, a specialty coffee roaster in València, on Shopify. Concept project, 2026.
+- [Go Jabu, website design, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/projects/go-jabu/): Website design for Jabu, a distribution and ecommerce platform for small shops in southern Africa: homepage and pages for brands and for shops.
+- [Go Viko, store design and development, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/projects/go-viko/): Shopify design and development of the store for Viko, water bottles in Australia: homepage, product page and a page for businesses.
+- [ID Coffee, Shopify store design and development, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/projects/id-coffee/): Shopify design and development of the ecommerce store for ID Coffee, a Chilean slow-coffee café: homepage, coffee shopping and subscriptions, on desktop and mobile.
+- [Projects by Jhon Vivas, UX/UI designer](https://portafolio-ux-jhon.vercel.app/en/projects/): Twelve UX/UI projects by Jhon Vivas: seven live and five concepts, from payment portals to Shopify stores.
+- [Kissaten, identity and website, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/projects/kissaten/): Digital identity and a website proposal for Kissaten Place, a specialty coffee and brunch café in Madrid that only had a Linktree. Concept project, 2026.
+- [Lobo Creaciones, homepage redesign, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/projects/lobo-creaciones/): Homepage redesign for Lobo Creaciones, a Chilean Shopify Plus agency: proposition, figures, clients, services and partners on desktop and mobile.
+- [Servipag, portal redesign and design system, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/projects/servipag/): Redesign of the Servipag portal and its design system in Figma, built on Bootstrap 5. A UX/UI design project with Kibernum, 2023-2024.
+- [Sublime Local, Shopify store design and development, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/projects/sublime-local/): Shopify design and development of the ecommerce store for Sublime Local, a Colombian brand of granolas and jams: homepage, catalogue and checkout, on desktop and mobile.
+- [The Fix, audit and redesign, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/projects/the-fix/): UX audit and redesign of the store for The Fix Coffee Roasters, specialty coffee roasters in Madrid: homepage, collection and product page.
+- [Tostado, homepage and product page redesign, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/projects/tostado/): UX audit and a homepage and product page proposal for Tostado, a Latin American specialty coffee roaster, on Shopify. Concept project, 2026.
+- [Design system, Jhon Vivas, UX/UI designer](https://portafolio-ux-jhon.vercel.app/en/design-system/): The design system behind Jhon Vivas’s portfolio: principles, colour, typography, spacing, motion, components and accessibility.
+- [About, Jhon Vivas, UX/UI designer](https://portafolio-ux-jhon.vercel.app/en/about/): I’m Jhon Vivas, a UX/UI designer in Madrid. I’ve designed websites and online stores since 2019; today, digital products and Shopify stores.

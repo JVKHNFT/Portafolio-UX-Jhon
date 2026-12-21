@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portafolio-ux-jhon.vercel.app/sitemap.xml

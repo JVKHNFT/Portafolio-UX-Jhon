@@ -1,6 +1,5 @@
 (() => {
-  const portada = document.querySelector('.srv-portada');
-  if (!window.gsap || matchMedia('(prefers-reduced-motion: reduce)').matches) { if (portada) portada.classList.add('lista'); return; }
+  if (!window.gsap || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   if (window.SplitText) gsap.registerPlugin(SplitText);
   const { clamp } = gsap.utils;
   const palabras = el => window.SplitText ? new SplitText(el, { type: 'words', aria: 'none' }).words : [el];
@@ -26,16 +25,6 @@
       if (primera) t.tl.progress(p);
       else gsap.to(t.tl, { progress: p, duration: .5, ease: 'power2.out', overwrite: true });
     });
-  }
-
-  if (portada) {
-    portada.classList.add('lista');
-    const titulo = portada.querySelector('h1'), entrada = portada.querySelector('.entrada'), etiqueta = portada.querySelector('.sis-etiqueta');
-    const trozos = palabras(titulo);
-    gsap.timeline({ defaults: { ease: 'power3.out' } })
-      .from(etiqueta, { autoAlpha: 0, x: -16, duration: .6 })
-      .from(trozos, { yPercent: 60, autoAlpha: 0, duration: .9, stagger: .06 }, '<.1')
-      .from(entrada, { y: 24, autoAlpha: 0, duration: .8 }, '-=.5');
   }
 
   document.querySelectorAll('.srv-servicio').forEach(seccion => {

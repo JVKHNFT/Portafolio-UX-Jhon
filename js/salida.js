@@ -7,7 +7,7 @@
   const escena = salida.querySelector('.salida-escena'), sitio = salida.querySelector('.salida-cursor svg'), titulo = salida.querySelector('h1'), texto = salida.querySelector('.entrada'), siguiente = salida.nextElementSibling, boton = salida.querySelector('.parar');
   const datos = sitio.parentNode.dataset, vista = sitio.viewBox.baseVal, [EX, EY] = (datos.eje || '0 148').split(' ').map(Number);
   const forma = new Path2D(sitio.querySelector('path').getAttribute('d')), CAJA = { x: vista.x, y: vista.y, w: vista.width, h: vista.height }, GROSOR = 22;
-  const GIRO = +(datos.giro || 0) / 180, ANCLAR = 'anclar' in datos, ATRAER = 'atraer' in datos, FUNDIDO = 'fundido' in datos, PIEZA = +(datos.pieza || 1);
+  const GIRO = +(datos.giro || 0) / 180, ANCLAR = 'anclar' in datos, ATRAER = 'atraer' in datos, FUNDIDO = 'fundido' in datos, PIEZA = +(datos.pieza || 1), VAIVEN = +(datos.vaiven || 1);
   const I1 = GIRO ? .5 : .06, I2 = GIRO ? .58 : .16;
   const LETRAS = 'JHONVIVASUXUI', VIOLETA = '#672FF2';
   const LOGOS = ['figma', 'miro', 'adobe-xd', 'hotjar', 'claude', 'shopify', 'html', 'css', 'visual-studio-code', 'canva'];
@@ -112,7 +112,7 @@
     const { p, vida } = estado, { densidad, escala, cx, cy } = caja;
     const giro = GIRO * Math.PI * gsap.parseEase('sine.inOut')(clamp(0, 1, (p - .03) / (I1 - .03))), impulso = tramo(I1, I2, p);
     const e = clamp(0, 1, (p - I2) / (1 - I2)), fuera = 1 - (1 - e) ** 3, quieto = 1 - tramo(I1 - .05, I1 + .05, p);
-    const vaiven = Math.sin(reloj * .7) * .32 * quieto, junta = interpolate(1, .84, impulso), cos = Math.cos(giro), sen = Math.sin(giro), radio = Math.hypot(caja.w, caja.h) * .62;
+    const vaiven = Math.sin(reloj * .7) * .32 * VAIVEN * quieto, junta = interpolate(1, .84, impulso), cos = Math.cos(giro), sen = Math.sin(giro), radio = Math.hypot(caja.w, caja.h) * .62;
     rotura.progress(e);
     const limite = siguiente ? siguiente.getBoundingClientRect().top - escena.getBoundingClientRect().top + 40 : 1e5;
     ctx.setTransform(densidad, 0, 0, densidad, 0, 0);

@@ -40,9 +40,11 @@
 }
 .srv-casos-titulo { margin-top: var(--e-7); font-weight: 400; }
 .srv-casos-titulo + .srv-casos { margin-top: var(--e-4); }
-.srv-portada h1 { font-size: var(--t-portada); line-height: 1.04; letter-spacing: -.035em; max-width: 14em; }
-@media (prefers-reduced-motion: no-preference) {
-  .con-js .srv-portada :is(h1, .entrada, .sis-etiqueta) { opacity: 0; animation: srv-mostrar 0s 2.5s forwards; }
-  .con-js .srv-portada.lista :is(h1, .entrada, .sis-etiqueta) { opacity: 1; animation: none; }
+@media (min-width: 48rem), (min-width: 30rem) and (max-height: 30rem) {
+  .srv-figura { padding-left: min(12vw, 10rem); }
+  .srv-figura svg { max-width: 40vw; height: 58%; }
 }
-@keyframes srv-mostrar { to { opacity: 1; } }
+@media (min-width: 48rem) and (max-width: 64rem) and (min-height: 40rem) {
+  .srv-figura { padding-left: 24vw; }
+  .srv-figura svg { max-width: 64vw; height: 52%; }
+}

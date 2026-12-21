@@ -1,0 +1,53 @@
+@font-face { font-family: "Google Sans"; src: url("../assets/fonts/GoogleSans-latin.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+
+:root {
+  color-scheme: light;
+
+  --papel: #F8F7F3;
+  --papel-2: #EFEDE6;
+  --blanco: #FFFFFF;
+  --tinta: #1C1A32;
+  --tinta-2: #4A4860;
+  --violeta: #672FF2;
+  --violeta-fuerte: #4E1FC4;
+  --lila: #E9E2FD;
+  --linea: #DAD7CE;
+  --control: #757388;
+  --error: #A8201A;
+  --exito: #17603A;
+
+  --fuente: "Google Sans", system-ui, sans-serif;
+  --fuente-rotulo: "Lemon Milk", "Google Sans", system-ui, sans-serif;
+  --t-portada: clamp(2.75rem, 1.5rem + 5.4vw, 6rem);
+  --t-titulo: clamp(2.125rem, 1.4rem + 3vw, 4rem);
+  --t-seccion: clamp(1.625rem, 1.3rem + 1.4vw, 2.5rem);
+  --t-apartado: 1.375rem;
+  --t-entrada: clamp(1.25rem, 1.15rem + .45vw, 1.5rem);
+  --t-texto: 1.125rem;
+  --t-apoyo: 1rem;
+  --t-nota: .875rem;
+
+  --e-1: .25rem; --e-2: .5rem; --e-3: 1rem; --e-4: 1.5rem; --e-5: 2rem;
+  --e-6: 3rem; --e-7: 4rem; --e-8: 6rem; --e-9: 10rem;
+  --margen: clamp(1.25rem, 5vw, 5rem);
+  --canal: clamp(1rem, 2vw, 1.5rem);
+  --ancho: 80rem;
+  --lectura: 62ch;
+
+  --r-campo: .5rem;
+  --r-imagen: .75rem;
+  --r-pildora: 999px;
+  --cabecera: 4.75rem;
+  --toque: 2.75rem;
+
+  --m-rapido: 160ms;
+  --m-medio: 320ms;
+  --m-lento: 640ms;
+  --m-cursor: 1100ms;
+  --curva-salida: cubic-bezier(.22, .8, .2, 1);
+  --curva-viaje: cubic-bezier(.65, 0, .15, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --m-rapido: 1ms; --m-medio: 1ms; --m-lento: 1ms; --m-cursor: 1ms; }
+}

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ID Coffee, Shopify store design and development, Jhon Vivas</title>
+<meta name="description" content="Shopify design and development of the ecommerce store for ID Coffee, a Chilean slow-coffee café: homepage, coffee shopping and subscriptions, on desktop and mobile.">
+<meta property="og:title" content="ID Coffee, Shopify store design and development, Jhon Vivas">
+<meta property="og:description" content="Shopify design and development of the ecommerce store for ID Coffee, a Chilean slow-coffee café: homepage, coffee shopping and subscriptions, on desktop and mobile.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta name="theme-color" content="#F8F7F3">
+<link rel="icon" href="../../../assets/logo/isotipo.svg" type="image/svg+xml">
+<link rel="preload" href="../../../assets/fonts/GoogleSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../css/tokens.css">
+<link rel="stylesheet" href="../../../css/componentes.css">
+<link rel="stylesheet" href="../../../css/comun.css">
+<link rel="stylesheet" href="../../../css/caso.css">
+<script>document.documentElement.classList.add('con-js');</script>
+<script src="../../../js/local.js" defer></script>
+<script src="../../../js/ampliacion.js" defer></script>
+<script src="../../../js/gsap.min.js" defer></script>
+<script src="../../../js/SplitText.min.js" defer></script>
+<script src="../../../js/menu.js" defer></script>
+<script src="../../../js/cabecera.js" defer></script>
+<script src="../../../js/botones.js" defer></script>
+<script src="../../../js/pie.js" defer></script>
+<script src="../../../js/subir.js" defer></script>
+<script src="../../../js/caso.js" defer></script>
+</head>
+<body id="arriba">
+<a class="saltar" href="#contenido">Skip to content</a>
+
+<header class="cabecera-fija">
+  <div class="cabecera">
+    <a class="marca" href="../../" aria-label="Jhon Vivas Online, home"><svg class="isotipo" viewBox="575 2566 771 600" aria-hidden="true"><path fill="#672FF2" d="M582.49,3124.24c0-19.26,15.66-35.01,34.88-35.01c19.18,0,34.92,15.74,34.92,35.01 c0,19.09-15.74,34.76-34.96,34.76C598.15,3159,582.49,3143.34,582.49,3124.24z M641.58,3124.16c0-13.36-10.93-24.24-24.24-24.24 s-24.16,10.89-24.16,24.24c0,13.27,10.84,24.12,24.16,24.12S641.58,3137.43,641.58,3124.16z"/><path fill="#672FF2" d="M801.99,3090.24v68.84h-0.5l-43.17-45.1v44.01h-10.59v-68.76h0.54l43.09,45.01v-44.01H801.99z"/><path fill="#672FF2" d="M941.39,3147.36v10.55h-40.7v-67.5h10.59v56.95H941.39z"/><path fill="#672FF2" d="M1035.57,3090.41h10.59v67.5h-10.59V3090.41z"/><path fill="#672FF2" d="M1199.14,3090.24v68.84h-0.5l-43.17-45.1v44.01h-10.59v-68.76h0.54l43.09,45.01v-44.01H1199.14z"/><path fill="#672FF2" d="M1308.43,3100.83v17.29h25.54v10.55h-25.54v18.68h29.6v10.55h-40.2v-67.5h40.2v10.43H1308.43z"/><path fill="#1C1A32" d="M754.43,2622.54h36.8v77.97h82.06v-77.97h36.8v195.19h-36.8v-82.33h-82.06v82.33h-36.8V2622.54z"/><path fill="#1C1A32" d="M1046.21,2818.58c-14.54,0-28.04-2.64-40.48-7.91c-12.45-5.27-23.22-12.49-32.3-21.67 c-9.09-9.18-16.22-19.99-21.4-32.44c-5.18-12.45-7.77-25.76-7.77-39.94c0-14.18,2.59-27.49,7.77-39.94 c5.18-12.45,12.31-23.26,21.4-32.44c9.09-9.18,19.85-16.4,32.3-21.67c12.45-5.27,25.94-7.91,40.48-7.91 c14.54,0,28.03,2.64,40.48,7.91c12.45,5.27,23.21,12.5,32.3,21.67c9.09,9.18,16.22,19.99,21.4,32.44 c5.18,12.45,7.77,25.76,7.77,39.94c0,14.18-2.59,27.49-7.77,39.94c-5.18,12.45-12.31,23.27-21.4,32.44 c-9.09,9.18-19.86,16.4-32.3,21.67C1074.24,2815.94,1060.74,2818.58,1046.21,2818.58z M1046.21,2783.68 c9.09,0,17.58-1.64,25.49-4.91c7.91-3.27,14.81-7.81,20.72-13.63c5.9-5.81,10.54-12.86,13.9-21.13c3.36-8.27,5.04-17.4,5.04-27.4 c0-9.99-1.68-19.13-5.04-27.4c-3.36-8.27-8-15.31-13.9-21.13c-5.91-5.81-12.81-10.36-20.72-13.63c-7.91-3.27-16.4-4.91-25.49-4.91 c-9.09,0-17.58,1.64-25.49,4.91c-7.91,3.27-14.82,7.82-20.72,13.63c-5.91,5.82-10.54,12.86-13.9,21.13 c-3.37,8.27-5.04,17.41-5.04,27.4c0,10,1.68,19.13,5.04,27.4c3.36,8.27,8,15.31,13.9,21.13c5.9,5.82,12.81,10.36,20.72,13.63 C1028.62,2782.05,1037.12,2783.68,1046.21,2783.68z"/><path fill="#1C1A32" d="M1179.76,2622.54h42.8l78.51,130.85h2.18l-2.18-37.62v-93.23h36.53v195.19h-38.71l-82.88-138.22h-2.18 l2.18,37.62v100.59h-36.26V2622.54z"/><path fill="#1C1A32" d="M581.55,2856.42h39.8l40.35,117.5l7.09,25.08h2.18l7.63-25.08l41.98-117.5h39.8l-71.15,195.19h-38.71 L581.55,2856.42z"/><path fill="#1C1A32" d="M788.69,2856.42h36.8v195.19h-36.8V2856.42z"/><path fill="#1C1A32" d="M856.74,2856.42h39.8l40.35,117.5l7.09,25.08h2.18l7.63-25.08l41.98-117.5h39.8l-71.15,195.19h-38.71 L856.74,2856.42z"/><path fill="#1C1A32" d="M1075.38,2856.42h41.98l73.33,195.19h-40.62l-16.08-46.62h-75.24l-16.08,46.62h-40.62L1075.38,2856.42z M1121.99,2971.19l-17.45-48.8l-7.09-23.72h-2.18l-7.09,23.72l-17.45,48.8H1121.99z"/><path fill="#1C1A32" d="M1271.66,3052.46c-8.36,0-16.36-1.15-23.99-3.44c-7.63-2.29-14.63-5.72-20.99-10.31 c-6.36-4.58-11.91-10.17-16.63-16.78c-4.73-6.61-8.45-14.31-11.18-23.12l34.62-13.21c2.54,9.51,6.99,17.4,13.36,23.65 c6.36,6.26,14.72,9.38,25.08,9.38c3.82,0,7.5-0.48,11.04-1.45c3.54-0.97,6.72-2.38,9.54-4.23c2.82-1.85,5.04-4.18,6.68-7 c1.64-2.82,2.45-6.08,2.45-9.78c0-3.52-0.64-6.69-1.91-9.51c-1.27-2.82-3.41-5.46-6.41-7.93c-3-2.47-6.91-4.84-11.72-7.13 c-4.82-2.29-10.77-4.67-17.86-7.14l-12-4.23c-5.27-1.76-10.59-4.14-15.95-7.13c-5.36-2.99-10.22-6.61-14.58-10.83 c-4.36-4.23-7.95-9.2-10.77-14.93c-2.82-5.72-4.23-12.2-4.23-19.42c0-7.4,1.5-14.31,4.5-20.74c3-6.43,7.27-12.06,12.81-16.91 c5.54-4.84,12.17-8.63,19.9-11.36c7.72-2.73,16.31-4.1,25.76-4.1c9.81,0,18.31,1.28,25.49,3.83c7.18,2.56,13.26,5.81,18.27,9.78 c5,3.96,9.04,8.32,12.13,13.08c3.09,4.76,5.36,9.25,6.82,13.48l-32.44,13.21c-1.82-5.29-5.14-10.04-9.95-14.27 c-4.82-4.23-11.41-6.34-19.76-6.34c-8,0-14.63,1.81-19.9,5.42c-5.27,3.61-7.91,8.32-7.91,14.14c0,5.64,2.54,10.44,7.63,14.4 c5.09,3.96,13.17,7.8,24.26,11.5l12.27,3.96c7.81,2.64,14.95,5.68,21.4,9.12c6.45,3.44,12,7.53,16.63,12.29 c4.64,4.76,8.18,10.17,10.63,16.25c2.45,6.08,3.68,13.08,3.68,21.01c0,9.87-2.04,18.37-6.13,25.5 c-4.09,7.13-9.32,12.99-15.68,17.57c-6.36,4.58-13.54,8.02-21.54,10.31C1287.1,3051.31,1279.29,3052.46,1271.66,3052.46z"/><path fill="#1C1A32" d="M679.15,2642.69v105.3c0,10.35-2.49,18.39-7.47,24.14c-4.99,5.75-11.98,8.62-20.98,8.62 c-8.04,0-14.85-2.3-20.41-6.9c-5.56-4.6-9.58-11.5-12.07-20.7l-35.64,14.66c4.78,15.52,13.27,27.69,25.43,36.5 c12.17,8.81,26.39,13.22,42.68,13.22c9.39,0,18.15-1.48,26.3-4.46c8.14-2.97,15.23-7.38,21.27-13.22 c6.04-5.84,10.82-13.12,14.38-21.84c3.54-8.72,5.31-18.83,5.31-30.33v-56.87L679.15,2642.69z"/><polygon class="cursor" fill="#672FF2" points="770.76,2597.25 719.36,2626.96 718.59,2686.32 627.1,2572.92"/></svg></a>
+    <nav class="idioma" aria-label="Language"><a href="../../../proyectos/id-coffee/" lang="es" hreflang="es" aria-label="ES, Español">ES</a><a href="./" lang="en" hreflang="en" aria-label="EN, English" aria-current="page">EN</a></nav>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><line class="raya-1" x1="4" y1="9" x2="20" y2="9"/><line class="raya-2" x1="4" y1="15" x2="20" y2="15"/></svg></button>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-label="Main" inert>
+  <div class="menu-fondo"></div>
+  <div class="menu-panel menu-navegar"><ul><li><a href="../../projects/">Projects</a></li><li><a href="../../process/">Process</a></li><li><a href="../../about/">About</a></li><li><a href="../../contact/">Contact</a></li></ul></div>
+  <a class="menu-panel menu-destacado" href="../../projects/servipag/"><span><strong>View Servipag</strong>A whole portal speaking one language</span><img src="../../../assets/proyectos/servipag.webp" width="1200" height="750" alt="" loading="lazy"></a>
+  <div class="menu-panel menu-contacto"><ul class="menu-redes"><li><a href="mailto:jhonvivasenyt@gmail.com" aria-label="Email: jhonvivasenyt@gmail.com"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg></a></li><li><a href="https://www.linkedin.com/in/jhon-vivas-5a5ba61a3/" rel="me" aria-label="LinkedIn"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M12 17v-6M12 13.5a2.5 2.5 0 0 1 5 0V17"/><circle class="lleno" cx="8" cy="7.75" r="1.1"/></svg></a></li><li><a href="https://www.instagram.com/jhonvivasonline/" rel="me" aria-label="Instagram"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="lleno" cx="17.2" cy="6.8" r="1"/></svg></a></li></ul><p class="menu-sitio"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Madrid, Spain</p></div>
+</nav>
+
+<main id="contenido" class="caso">
+  <header class="caso-cabeza">
+    <p class="nota caso-miga"><a href="../">Projects</a></p>
+    <h1 class="caso-titulo">ID Coffee</h1>
+    <p class="entrada caso-bajada">Shopify store design and development</p>
+    <dl class="caso-ficha">
+      <div><dt>Client</dt><dd>ID Coffee</dd></div>
+      <div><dt>Sector</dt><dd>Specialty coffee, Chile</dd></div>
+      <div><dt>My role</dt><dd>Ecommerce design and development in Shopify</dd></div>
+      <div><dt>Deliverables</dt><dd>Online store for desktop and mobile</dd></div>
+      <div><dt>Website</dt><dd><a class="enlace" href="https://idcoffee.cl/" rel="noopener">idcoffee.cl</a></dd></div>
+      <div><dt>Status</dt><dd><span class="estado estado-implementado">Live</span></dd></div>
+    </dl>
+  </header>
+
+  <section class="caso-bloque" aria-labelledby="t-resumen">
+    <h2 class="nota" id="t-resumen">Summary</h2>
+    <div class="caso-texto">
+      <p>ID Coffee is a Chilean café that roasts its own beans and also sells them online. Its idea is slow coffee: traceable coffee, made unhurriedly. The store had to convey that calm and, at the same time, lead straight to buying coffee or subscribing.</p>
+      <p>I designed the ecommerce store in Figma and built it in Shopify: a homepage with a photo of its own café, the proposition in one sentence and two clear paths from the first glance.</p>
+    </div>
+  </section>
+
+  <section class="caso-bloque" aria-labelledby="t-caracteristicas">
+    <h2 class="nota" id="t-caracteristicas">What’s included</h2>
+    <ul class="caso-lista">
+      <li><strong>A homepage with the proposition</strong><span>“Slow Coffee. Una taza, una identidad.” (one cup, one identity) and a sentence about its own roasting and traceability, over the photo of its café.</span></li>
+      <li><strong>Two paths from the homepage</strong><span>“Ver todos los cafés” (see all coffees) to buy now and “Suscripciones de Café” (coffee subscriptions) to receive it regularly.</span></li>
+      <li><strong>Delivery time in view</strong><span>An announcement bar that says when the order arrives: in 2 to 5 working days.</span></li>
+      <li><strong>Designed for mobile</strong><span>Menu, search, account and cart in the header, and the homepage with full-width buttons.</span></li>
+    </ul>
+  </section>
+
+  <section class="caso-bloque" aria-labelledby="t-herramientas">
+    <h2 class="nota" id="t-herramientas">Tools</h2>
+    <ul class="caso-herramientas"><li><img src="../../../assets/herramientas/figma.svg" width="28" height="28" alt="">Figma</li><li><img src="../../../assets/herramientas/shopify.svg" width="28" height="28" alt="">Shopify</li></ul>
+  </section>
+
+  <section class="caso-galeria" aria-labelledby="t-galeria">
+    <h2 class="solo-lector" id="t-galeria">Project images</h2>
+      <div class="caso-fila-imagenes caso-g1">
+        <figure class="caso-imagen">
+          <a class="caso-marco" href="../../../assets/img/ID%20Coffee/Main%20Banner%20ID.webp" aria-label="View full image: The store on laptop and mobile"><img src="../../../assets/img/ID%20Coffee/Main%20Banner%20ID.webp" width="1344" height="756" alt="The ID Coffee store on a laptop and a phone, with the homepage “Slow Coffee. Una taza, una identidad.”, on the counter of its café with the logo on the wall" loading="lazy" decoding="async"></a>
+          <figcaption>The store on laptop and mobile</figcaption>
+        </figure>
+      </div>
+      <div class="caso-fila-imagenes caso-g2 caso-cuadro">
+        <figure class="caso-imagen">
+          <a class="caso-marco" href="../../../assets/img/ID%20Coffee/ID%20Desktop.webp" aria-label="View full image: In the café"><img src="../../../assets/img/ID%20Coffee/ID%20Desktop.webp" width="1080" height="1440" alt="A laptop showing the store’s homepage, open on the ID Coffee counter, with the logo on the wall and the espresso machine behind" loading="lazy" decoding="async"></a>
+          <figcaption>In the café</figcaption>
+        </figure>
+        <figure class="caso-imagen">
+          <a class="caso-marco caso-contener" href="../../../assets/img/ID%20Coffee/ID%20Mobile.webp" aria-label="View full image: Homepage on mobile"><img src="../../../assets/img/ID%20Coffee/ID%20Mobile.webp" width="854" height="1026" alt="Homepage on mobile: a “Recibe entre 2 y 5 días hábiles” (arrives in 2 to 5 working days) bar, the headline “Slow Coffee. Una taza, una identidad.” and the buttons “Ver todos los cafés” and “Suscripciones de Café”" loading="lazy" decoding="async"></a>
+          <figcaption>Homepage on mobile</figcaption>
+        </figure>
+      </div>
+  </section>
+
+  <p class="caso-volver"><a class="boton boton-secundario" href="../">Back to projects</a></p>
+</main>
+
+<footer class="pie" aria-labelledby="t-contacto">
+  <div class="pie-contacto">
+    <div>
+      <h2 class="pie-titular" id="t-contacto">Let’s make something <span>easy to use.</span></h2>
+      <p class="entrada">Write to me about a role, a project or a screen that isn’t working.</p>
+      <div class="pie-acciones">
+        <a class="pie-correo" href="mailto:jhonvivasenyt@gmail.com">jhonvivasenyt@gmail.com</a>
+        <a class="boton boton-principal insignia" href="../../contact/"><span class="solo-lector">Tell me about your project</span><svg class="insignia-aro" viewBox="0 0 160 160" aria-hidden="true"><path id="aro" d="M80 26a54 54 0 1 1-.01 0"/><text><textPath href="#aro" textLength="334">Let’s work together  •  Let’s work together  •  </textPath></text></svg><svg class="insignia-flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+    <svg class="pie-jota" viewBox="1368 1444 360 520" aria-hidden="true"><path class="cuerpo" fill="#1C1A32" d="M1543.25,1584.42V1786c0,19.81-4.77,35.21-14.3,46.21c-9.55,11.01-22.93,16.51-40.17,16.51c-15.4,0-28.43-4.4-39.07-13.2c-10.64-8.81-18.34-22.01-23.1-39.62l-68.23,28.06c9.16,29.71,25.4,53.01,48.69,69.88c23.29,16.87,50.53,25.31,81.71,25.31c17.97,0,34.75-2.84,50.35-8.53c15.59-5.68,29.16-14.12,40.71-25.31c11.56-11.18,20.72-25.12,27.52-41.81c6.78-16.69,10.17-36.04,10.17-58.06v-108.87L1543.25,1584.42z"/><polygon class="punta" fill="#672FF2" points="1718.62,1497.43 1620.22,1554.31 1618.74,1667.95 1443.6,1450.85"/></svg>
+  </div>
+  <div class="pie-columnas">
+    <nav aria-labelledby="pie-paginas"><h3 class="nota" id="pie-paginas">Pages</h3><ul><li><a class="rueda" href="../" aria-current="page"><span>Projects</span></a></li><li><a class="rueda" href="../../process/"><span>Process</span></a></li><li><a class="rueda" href="../../about/"><span>About</span></a></li><li><a class="rueda" href="../../contact/"><span>Contact</span></a></li></ul></nav>
+    <nav aria-labelledby="pie-proyectos"><h3 class="nota" id="pie-proyectos">Featured projects</h3><ul><li><a class="rueda" href="../../projects/servipag/"><span>Servipag</span></a></li><li><a class="rueda" href="../../projects/go-viko/"><span>Go Viko</span></a></li><li><a class="rueda" href="../../projects/lobo-creaciones/"><span>Lobo Creaciones</span></a></li><li><a class="rueda" href="../../projects/the-fix/"><span>The Fix</span></a></li></ul></nav>
+    <div><h3 class="nota">Jhon Vivas</h3><p class="apoyo">UX/UI designer in Madrid. Digital products, design systems and Shopify stores.</p><ul><li><a class="rueda" href="https://www.linkedin.com/in/jhon-vivas-5a5ba61a3/" rel="me"><span>LinkedIn</span></a></li><li><a class="rueda" href="https://www.instagram.com/jhonvivasonline/" rel="me"><span>Instagram</span></a></li></ul></div>
+  </div>
+  <div class="pie-nombre" role="img" aria-label="Jhon Vivas"><svg viewBox="581 2572 758 248"><g class="pieza"><path fill="#1C1A32" d="M679.15,2642.69v105.3c0,10.35-2.49,18.39-7.47,24.14c-4.99,5.75-11.98,8.62-20.98,8.62 c-8.04,0-14.85-2.3-20.41-6.9c-5.56-4.6-9.58-11.5-12.07-20.7l-35.64,14.66c4.78,15.52,13.27,27.69,25.43,36.5 c12.17,8.81,26.39,13.22,42.68,13.22c9.39,0,18.15-1.48,26.3-4.46c8.14-2.97,15.23-7.38,21.27-13.22 c6.04-5.84,10.82-13.12,14.38-21.84c3.54-8.72,5.31-18.83,5.31-30.33v-56.87L679.15,2642.69z"/><polygon fill="#672FF2" points="770.76,2597.25 719.36,2626.96 718.59,2686.32 627.1,2572.92"/></g><g class="pieza"><path fill="#1C1A32" d="M754.43,2622.54h36.8v77.97h82.06v-77.97h36.8v195.19h-36.8v-82.33h-82.06v82.33h-36.8V2622.54z"/></g><g class="pieza"><path fill="#1C1A32" d="M1046.21,2818.58c-14.54,0-28.04-2.64-40.48-7.91c-12.45-5.27-23.22-12.49-32.3-21.67 c-9.09-9.18-16.22-19.99-21.4-32.44c-5.18-12.45-7.77-25.76-7.77-39.94c0-14.18,2.59-27.49,7.77-39.94 c5.18-12.45,12.31-23.26,21.4-32.44c9.09-9.18,19.85-16.4,32.3-21.67c12.45-5.27,25.94-7.91,40.48-7.91 c14.54,0,28.03,2.64,40.48,7.91c12.45,5.27,23.21,12.5,32.3,21.67c9.09,9.18,16.22,19.99,21.4,32.44 c5.18,12.45,7.77,25.76,7.77,39.94c0,14.18-2.59,27.49-7.77,39.94c-5.18,12.45-12.31,23.27-21.4,32.44 c-9.09,9.18-19.86,16.4-32.3,21.67C1074.24,2815.94,1060.74,2818.58,1046.21,2818.58z M1046.21,2783.68 c9.09,0,17.58-1.64,25.49-4.91c7.91-3.27,14.81-7.81,20.72-13.63c5.9-5.81,10.54-12.86,13.9-21.13c3.36-8.27,5.04-17.4,5.04-27.4 c0-9.99-1.68-19.13-5.04-27.4c-3.36-8.27-8-15.31-13.9-21.13c-5.91-5.81-12.81-10.36-20.72-13.63c-7.91-3.27-16.4-4.91-25.49-4.91 c-9.09,0-17.58,1.64-25.49,4.91c-7.91,3.27-14.82,7.82-20.72,13.63c-5.91,5.82-10.54,12.86-13.9,21.13 c-3.37,8.27-5.04,17.41-5.04,27.4c0,10,1.68,19.13,5.04,27.4c3.36,8.27,8,15.31,13.9,21.13c5.9,5.82,12.81,10.36,20.72,13.63 C1028.62,2782.05,1037.12,2783.68,1046.21,2783.68z"/></g><g class="pieza"><path fill="#1C1A32" d="M1179.76,2622.54h42.8l78.51,130.85h2.18l-2.18-37.62v-93.23h36.53v195.19h-38.71l-82.88-138.22h-2.18 l2.18,37.62v100.59h-36.26V2622.54z"/></g></svg><svg viewBox="581 2805.6 758 248"><g class="pieza"><path fill="#1C1A32" d="M581.55,2856.42h39.8l40.35,117.5l7.09,25.08h2.18l7.63-25.08l41.98-117.5h39.8l-71.15,195.19h-38.71 L581.55,2856.42z"/></g><g class="pieza"><path fill="#1C1A32" d="M788.69,2856.42h36.8v195.19h-36.8V2856.42z"/></g><g class="pieza"><path fill="#1C1A32" d="M856.74,2856.42h39.8l40.35,117.5l7.09,25.08h2.18l7.63-25.08l41.98-117.5h39.8l-71.15,195.19h-38.71 L856.74,2856.42z"/></g><g class="pieza"><path fill="#1C1A32" d="M1075.38,2856.42h41.98l73.33,195.19h-40.62l-16.08-46.62h-75.24l-16.08,46.62h-40.62L1075.38,2856.42z M1121.99,2971.19l-17.45-48.8l-7.09-23.72h-2.18l-7.09,23.72l-17.45,48.8H1121.99z"/></g><g class="pieza"><path fill="#1C1A32" d="M1271.66,3052.46c-8.36,0-16.36-1.15-23.99-3.44c-7.63-2.29-14.63-5.72-20.99-10.31 c-6.36-4.58-11.91-10.17-16.63-16.78c-4.73-6.61-8.45-14.31-11.18-23.12l34.62-13.21c2.54,9.51,6.99,17.4,13.36,23.65 c6.36,6.26,14.72,9.38,25.08,9.38c3.82,0,7.5-0.48,11.04-1.45c3.54-0.97,6.72-2.38,9.54-4.23c2.82-1.85,5.04-4.18,6.68-7 c1.64-2.82,2.45-6.08,2.45-9.78c0-3.52-0.64-6.69-1.91-9.51c-1.27-2.82-3.41-5.46-6.41-7.93c-3-2.47-6.91-4.84-11.72-7.13 c-4.82-2.29-10.77-4.67-17.86-7.14l-12-4.23c-5.27-1.76-10.59-4.14-15.95-7.13c-5.36-2.99-10.22-6.61-14.58-10.83 c-4.36-4.23-7.95-9.2-10.77-14.93c-2.82-5.72-4.23-12.2-4.23-19.42c0-7.4,1.5-14.31,4.5-20.74c3-6.43,7.27-12.06,12.81-16.91 c5.54-4.84,12.17-8.63,19.9-11.36c7.72-2.73,16.31-4.1,25.76-4.1c9.81,0,18.31,1.28,25.49,3.83c7.18,2.56,13.26,5.81,18.27,9.78 c5,3.96,9.04,8.32,12.13,13.08c3.09,4.76,5.36,9.25,6.82,13.48l-32.44,13.21c-1.82-5.29-5.14-10.04-9.95-14.27 c-4.82-4.23-11.41-6.34-19.76-6.34c-8,0-14.63,1.81-19.9,5.42c-5.27,3.61-7.91,8.32-7.91,14.14c0,5.64,2.54,10.44,7.63,14.4 c5.09,3.96,13.17,7.8,24.26,11.5l12.27,3.96c7.81,2.64,14.95,5.68,21.4,9.12c6.45,3.44,12,7.53,16.63,12.29 c4.64,4.76,8.18,10.17,10.63,16.25c2.45,6.08,3.68,13.08,3.68,21.01c0,9.87-2.04,18.37-6.13,25.5 c-4.09,7.13-9.32,12.99-15.68,17.57c-6.36,4.58-13.54,8.02-21.54,10.31C1287.1,3051.31,1279.29,3052.46,1271.66,3052.46z"/></g></svg></div>
+  <p class="pie-legal nota"><span>© 2026 Jhon Vivas Online</span><a href="../../privacidad/">Privacy</a></p>
+  <a class="subir" href="#arriba" aria-label="Back to the top of the page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+</footer>
+</body>
+</html>

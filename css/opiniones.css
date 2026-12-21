@@ -1,0 +1,25 @@
+.voz figure { display: grid; gap: var(--e-4); }
+.voz blockquote { font-size: var(--t-entrada); line-height: 1.4; letter-spacing: -.01em; text-wrap: pretty; }
+.voz figcaption { display: grid; gap: .125rem; font-size: var(--t-apoyo); line-height: 1.45; }
+.voz figcaption strong { font-weight: 700; }
+.voz figcaption span { color: var(--tinta-2); }
+.voz .voz-fuente { font-size: var(--t-nota); }
+
+.voces-lista { display: grid; gap: var(--e-6); }
+.voces-vivas .voces-lista { gap: 0; }
+.voces-vivas .voz { grid-area: 1 / 1; }
+.voces-vivas .voz[inert] { visibility: hidden; }
+.voces-vivas .voz blockquote { font-size: var(--t-seccion); line-height: 1.22; letter-spacing: -.015em; }
+.voces-cuenta { display: flex; gap: .375rem; }
+.voces-cuenta span { width: 1.75rem; height: 3px; border-radius: 2px; background: var(--linea); transition: background var(--m-medio); }
+.voces-cuenta span.activa { background: var(--violeta); }
+
+.opiniones { width: calc(100% - 2 * var(--margen)); max-width: var(--ancho); margin-inline: auto; padding-block: clamp(4.5rem, 10vw, 9rem); }
+.opiniones .titulo { margin-bottom: clamp(2.5rem, 6vw, 4.5rem); }
+.opiniones-lista { display: grid; gap: var(--e-6) var(--canal); }
+.opiniones-lista .voz { padding-top: var(--e-4); border-top: 1px solid var(--linea); }
+.opiniones-lista .voz:first-child blockquote { max-width: 30em; font-size: var(--t-seccion); line-height: 1.25; letter-spacing: -.015em; }
+@media (min-width: 48rem) {
+  .opiniones-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--e-7) clamp(2rem, 5vw, 5rem); }
+  .opiniones-lista .voz:first-child { grid-column: 1 / -1; padding-top: 0; border-top: 0; }
+}

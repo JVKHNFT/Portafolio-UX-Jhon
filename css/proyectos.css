@@ -1,0 +1,29 @@
+.mural, .otros > .titulo { width: calc(100% - 2 * var(--margen)); margin-inline: auto; }
+.mural { --fila: clamp(4.5rem, 8vw, 7.5rem); position: relative; display: flow-root; padding-top: clamp(1rem, 3svh, 2rem); }
+.mural [hidden] { display: none; }
+.mural-cabeza { padding-block: clamp(1.5rem, 6vw, 6.5rem) clamp(3rem, 6vw, 6rem); }
+.mural-cabeza h1 { font-size: clamp(3.5rem, 17.5vw, 7rem); font-weight: 400; line-height: 1; letter-spacing: -.05em; margin-left: -.05em; width: fit-content; }
+.mural-cabeza .entrada { margin-block: var(--e-3) var(--e-5); max-width: 26ch; }
+.mural-mandos { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-2); }
+.mural-mandos .filtro { display: contents; }
+.filtro span { font-weight: 400; font-variant-numeric: tabular-nums; margin-left: .25rem; }
+.ficha { margin-bottom: var(--fila); gap: var(--e-2); }
+.ficha .proyecto-imagen { margin-bottom: var(--e-2); }
+.ficha-texto { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--e-3); }
+.ficha-texto :is(h2, h3) { font-size: var(--t-seccion); font-weight: 400; line-height: 1.2; letter-spacing: -.03em; }
+.ficha .proyecto-datos { justify-content: flex-start; gap: 0 var(--e-4); }
+.ficha:is(:hover, :focus-within) .proyecto-imagen img { transform: none; }
+.rotulo { display: grid; place-items: center; background: var(--lila); }
+.rotulo img { width: 62%; height: auto; object-fit: contain; }
+.otros { padding-top: clamp(1.5rem, 5vw, 5rem); }
+.otros > .titulo { margin-bottom: clamp(2rem, 4vw, 3.5rem); }
+
+.iman { position: fixed; z-index: -1; inset: 0 auto auto 0; width: 100%; height: 100lvh; pointer-events: none; }
+
+@media (min-width: 48rem) {
+  .mural-cabeza, .ficha { width: calc(50% - clamp(1.25rem, 3.5vw, 3.5rem)); float: left; clear: left; }
+  .mural-cabeza h1 { font-size: min(8.4vw, 11rem); }
+  .mural-cabeza ~ .ficha:nth-child(even of :not([hidden])) { float: right; clear: right; }
+  .otros .ficha:nth-child(even) { float: right; clear: right; }
+  .otros .ficha:nth-child(even) { margin-top: 6rem; }
+}

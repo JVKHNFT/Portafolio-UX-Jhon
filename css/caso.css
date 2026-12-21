@@ -1,0 +1,119 @@
+.caso { --col: minmax(0, 1fr); width: calc(100% - 2 * var(--margen)); max-width: var(--ancho); margin-inline: auto; padding-top: calc(var(--cabecera) + clamp(2.5rem, 7vw, 5rem)); }
+
+.caso-cabeza { display: grid; gap: var(--e-4); padding-bottom: clamp(3rem, 8vw, 6rem); }
+.caso-miga a { color: var(--tinta-2); }
+.caso-miga a:hover { color: var(--violeta); }
+.caso-titulo { font-size: clamp(3.5rem, 1.6rem + 9vw, 9.5rem); font-weight: 400; line-height: 1.12; letter-spacing: -.02em; margin-block: -.1em; }
+.caso-bajada { max-width: 24em; color: var(--tinta-2); }
+.caso-ficha { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--e-4) var(--canal); margin-top: var(--e-5); padding-top: var(--e-4); border-top: 1px solid var(--linea); }
+.caso-ficha dt { color: var(--tinta-2); font-size: var(--t-apoyo); }
+.caso-ficha dd { font-size: var(--t-texto); text-wrap: pretty; }
+.caso-ficha .enlace { display: inline-flex; align-items: center; min-height: var(--toque); margin-block: calc((var(--toque) - 1.5em) / -2); }
+@media (min-width: 48rem) { .caso-ficha { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 64rem) { .caso-ficha { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+
+.caso-bloque { display: grid; gap: var(--e-4); padding-block: var(--e-5) clamp(3rem, 7vw, 5.5rem); border-top: 1px solid var(--linea); }
+.caso-texto { display: grid; gap: var(--e-4); }
+.caso-texto p { max-width: 36em; font-size: var(--t-entrada); line-height: 1.45; text-wrap: pretty; }
+.caso-lista { display: grid; }
+.caso-lista li { display: grid; gap: .125rem var(--canal); padding-block: .875rem; border-bottom: 1px solid var(--linea); }
+.caso-lista li:first-child { padding-top: 0; }
+.caso-lista strong { font-weight: 400; font-size: var(--t-entrada); }
+.caso-lista span { color: var(--tinta-2); }
+.caso-herramientas { display: flex; flex-wrap: wrap; gap: var(--e-3) var(--e-5); }
+.caso-herramientas li { display: inline-flex; align-items: center; gap: .625rem; font-size: var(--t-entrada); }
+.caso-herramientas img { width: 1.75rem; height: 1.75rem; }
+@media (min-width: 48rem) { .caso-lista li { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); align-items: baseline; } }
+@media (min-width: 64rem) {
+  .caso-bloque { grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); }
+  .caso-cabeza { grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); column-gap: 0; }
+  .caso-cabeza > :not(.caso-miga, .caso-ficha) { grid-column: 2; }
+  .caso-miga { grid-row: 1 / 3; align-self: start; padding-top: .75em; }
+  .caso-ficha { grid-column: 1 / -1; }
+}
+
+.caso-galeria { display: grid; gap: clamp(1.25rem, 3vw, 2.5rem); padding-top: var(--e-5); border-top: 1px solid var(--linea); }
+.caso-fila-imagenes { display: grid; gap: clamp(1.25rem, 3vw, 2.5rem) var(--canal); align-items: end; }
+@media (min-width: 40rem) {
+  .caso-g2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .caso-g3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .caso-g3 > :last-child { grid-column: 1 / -1; }
+}
+@media (min-width: 64rem) {
+  .caso-g3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .caso-g3 > :last-child { grid-column: auto; }
+}
+.caso-imagen { display: grid; gap: var(--e-2); }
+.caso-imagen figcaption { color: var(--tinta-2); font-size: var(--t-apoyo); }
+.caso-marco { display: block; overflow: hidden; border-radius: var(--r-imagen); background: var(--papel-2); outline-offset: 4px; }
+.caso-marco img { display: block; width: 100%; height: auto; transition: transform var(--m-medio) var(--curva-salida); }
+.caso-marco:hover img { transform: scale(1.015); }
+.caso-alta .caso-marco { aspect-ratio: 4 / 5; }
+.caso-alta .caso-marco img { height: 100%; object-fit: cover; object-position: 50% 0; }
+.caso-g3 .caso-alta .caso-marco { aspect-ratio: 3 / 4; }
+@media (min-width: 40rem) and (max-width: 63.99rem) { .caso-g3 > .caso-alta:last-child .caso-marco { aspect-ratio: 16 / 9; } }
+
+.caso-par .caso-movil { max-width: 19rem; }
+@media (min-width: 40rem) {
+  .caso-par { grid-template-columns: minmax(0, 3.51fr) minmax(0, 1fr); }
+  .caso-par .caso-movil { max-width: none; }
+  .caso-par .caso-alta .caso-marco { aspect-ratio: 1.6; }
+  .caso-par .caso-movil.caso-alta .caso-marco { aspect-ratio: .456; }
+}
+
+.caso-cuadro .caso-marco { aspect-ratio: 3 / 4; }
+.caso-cuadro .caso-marco img { height: 100%; object-fit: cover; }
+.caso-cuadro .caso-contener img { object-fit: contain; }
+
+.caso-volver { display: flex; justify-content: center; padding-block: clamp(4rem, 10vw, 7rem); }
+
+.caso-cifras { display: grid; gap: var(--e-5) var(--canal); padding-bottom: var(--e-4); }
+.caso-cifras dt { font-size: var(--t-titulo); line-height: 1; letter-spacing: -.03em; }
+.caso-cifras dd { max-width: 22em; margin-top: var(--e-2); color: var(--tinta-2); text-wrap: pretty; }
+@media (min-width: 40rem) { .caso-cifras { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+.caso-colores { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: var(--e-4) var(--canal); }
+.caso-colores li { display: grid; gap: .25rem; color: var(--tinta-2); font-size: var(--t-apoyo); }
+.caso-colores span { aspect-ratio: 3 / 2; margin-bottom: var(--e-2); border: 1px solid var(--linea); border-radius: var(--r-imagen); background: var(--muestra); }
+.caso-colores strong { color: var(--tinta); font-weight: 400; font-size: var(--t-texto); }
+
+.caso-icono .caso-marco { display: grid; place-items: center; aspect-ratio: 1; }
+.caso-icono .caso-marco img { width: 58%; height: 58%; object-fit: contain; }
+.caso-g3:has(.caso-icono) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.caso-g3:has(.caso-icono) > :last-child { grid-column: auto; }
+
+.caso-comparar { display: grid; gap: var(--e-5); padding-block: var(--e-5) clamp(3rem, 7vw, 5.5rem); border-top: 1px solid var(--linea); }
+.comparadores { display: grid; gap: var(--e-7) var(--canal); align-items: end; }
+@media (min-width: 64rem) { .comparadores { grid-template-columns: minmax(0, 3.1fr) minmax(0, 1fr); } }
+.comparar { --pos: 50%; display: grid; gap: var(--e-3); justify-items: center; }
+.comparar figcaption { justify-self: start; color: var(--tinta-2); font-size: var(--t-apoyo); }
+.comparar-movil { width: min(100%, 19rem); justify-self: center; }
+.comparar-marco { width: 100%; background: var(--tinta); }
+.comparar-escritorio .comparar-marco { padding: clamp(.375rem, 1vw, .75rem); border-radius: 1rem 1rem .25rem .25rem; }
+.comparar-escritorio .comparar-base { width: 104%; height: clamp(.5rem, 1.2vw, .875rem); margin-top: calc(-1 * var(--e-3)); border-radius: 0 0 .875rem .875rem; background: var(--tinta-2); }
+.comparar-movil .comparar-marco { padding: .5rem; border-radius: 2.5rem; }
+.comparar-pantalla { position: relative; overflow: hidden; background: var(--papel-2); touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.comparar-escritorio .comparar-pantalla { border-radius: .375rem; }
+.comparar-movil .comparar-pantalla { border-radius: 2rem; }
+.comparar-pantalla img { display: block; width: 100%; height: auto; pointer-events: none; -webkit-user-drag: none; }
+.comparar-despues { position: absolute; inset: 0; height: 100% !important; object-fit: cover; object-position: top; clip-path: inset(0 0 0 var(--pos)); }
+.comparar-cortina { position: absolute; top: 0; bottom: 0; left: var(--pos); width: 4px; margin-left: -2px; background: var(--papel); border-inline: 1px solid rgb(28 26 50 / .4); pointer-events: none; }
+.comparar-tirador { position: absolute; top: 50%; left: 50%; display: grid; place-items: center; width: var(--toque); height: var(--toque); border: 1.5px solid var(--tinta); border-radius: 50%; background: var(--papel); color: var(--tinta); transform: translate(-50%, -50%); }
+.comparar-tirador svg { width: 1.375rem; height: 1.375rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.comparar-etiqueta { position: absolute; top: .75rem; padding: .25rem .625rem; border-radius: var(--r-pildora); background: var(--tinta); color: var(--papel); font-size: var(--t-nota); line-height: 1.4; pointer-events: none; transition: opacity var(--m-medio); }
+.comparar-etiqueta-antes { left: .75rem; }
+.comparar-etiqueta-despues { right: .75rem; }
+.comparar-movil .comparar-etiqueta { top: 3.25rem; }
+.comparar-vivo .comparar-pantalla { cursor: ew-resize; }
+.comparar-control { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.comparar-vivo:has(.comparar-control:focus-visible) .comparar-tirador { outline: 2px solid var(--violeta); outline-offset: 3px; }
+.comparar-vivo.es-arrastre .comparar-tirador { background: var(--lila); }
+
+.caso-galeria .caso-imagen { animation: none; }
+
+@media (min-width: 64rem) { .comparadores-uno { grid-template-columns: minmax(0, 1fr); } }
+.caso-marca .caso-marco { position: relative; display: block; aspect-ratio: 3 / 2; background: #fff; border: 1px solid var(--linea); }
+.caso-marca .caso-marco img { position: absolute; inset: 22% 19%; width: 62%; height: 56%; object-fit: contain; }
+.caso-marca-noche .caso-marco { background: #1F1722; border-color: #1F1722; }
+@media (min-width: 48rem) { .comparadores-moviles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.caso-marca-cuadrada .caso-marco { aspect-ratio: 1; }

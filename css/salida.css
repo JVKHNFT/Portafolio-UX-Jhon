@@ -1,0 +1,30 @@
+.salida { --grande: clamp(3rem, 16.5vw, 7.5rem); position: relative; touch-action: pan-y pinch-zoom; margin-top: calc(-1 * var(--cabecera)); }
+.salida-escena { position: relative; display: grid; grid-template: minmax(0, 1fr) auto / minmax(0, 1fr) auto; gap: var(--e-3); contain: paint; height: 100lvh; min-height: 30rem; overflow: clip; padding: calc(var(--cabecera) + clamp(.5rem, 2svh, 1.5rem)) var(--margen) calc(100lvh - 100svh + clamp(1rem, 3svh, 2rem)); }
+.salida h1 { grid-column: 1 / -1; display: flex; flex-direction: column; justify-content: space-between; font-size: var(--grande); font-weight: 400; line-height: 1; letter-spacing: -.05em; }
+.salida h1 > span { position: relative; z-index: 1; width: fit-content; }
+.salida small { display: block; font-size: .36em; line-height: 1.15; letter-spacing: -.03em; }
+.salida-a { align-self: flex-end; }
+.salida .entrada { position: relative; z-index: 1; max-width: 34ch; font-size: clamp(1.125rem, 1rem + .45vw, 1.5rem); }
+.salida .parar { position: relative; z-index: 1; align-self: end; }
+.salida .parar[hidden] { display: none; }
+.salida-cursor { position: absolute; inset: calc(var(--cabecera) + var(--grande) * 1.6) 0 auto; height: calc(100svh - var(--cabecera) - var(--grande) * 3.1 - 10.5rem); display: grid; place-items: center; }
+.salida-cursor svg { height: 100%; max-width: 60vw; min-height: 0; }
+.salida-lienzo { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.salida-viva { height: calc(100lvh + 240svh); }
+.salida-viva .salida-escena { position: sticky; top: 0; }
+.salida-viva .salida-cursor svg { visibility: hidden; }
+.salida-viva.salida-corta { height: calc(100lvh + 120svh); }
+.salida-viva + * { position: relative; z-index: 1; margin-top: -85lvh; }
+.salida-figura svg { max-width: 78vw; }
+
+@media (min-width: 48rem), (min-width: 30rem) and (max-height: 30rem) {
+  .salida { --grande: min(8vw, 19svh); }
+  .salida-escena { grid-template: minmax(0, 1fr) / minmax(0, 1fr); min-height: 17rem; }
+  .salida h1, .salida .entrada, .salida .parar { grid-area: 1 / 1; }
+  .salida .entrada { align-self: start; width: min(24vw, 17em); margin-top: calc(var(--grande) * 1.414 + var(--e-4)); }
+  .salida .parar { align-self: end; justify-self: start; }
+  .salida-cursor { inset: var(--cabecera) 0 auto; height: calc(100svh - var(--cabecera)); }
+  .salida-cursor svg { height: 58%; }
+}
+@media (min-width: 30rem) and (max-height: 30rem) { .salida .entrada { font-size: 1rem; line-height: 1.4; width: 31vw; } }
+@media (min-width: 30rem) and (max-height: 22.5rem) { .salida { --grande: min(8vw, 15svh); } .salida .entrada { width: 36vw; margin-top: calc(var(--grande) * 1.414 + .5rem); } .salida .parar { justify-self: center; } .salida-cursor svg { height: 46%; } }

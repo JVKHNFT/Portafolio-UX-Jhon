@@ -1,0 +1,55 @@
+.contenedor { width: min(100% - 2 * var(--margen), var(--ancho)); margin-inline: auto; }
+.parar { display: grid; place-items: center; width: var(--toque); height: var(--toque); flex: none; padding: 0; border: 0; border-radius: 50%; background: var(--papel-2); transition: background-color var(--m-rapido); }
+.parar:hover { background: var(--linea); }
+.parar:focus-visible { border-radius: 50%; }
+.parar svg { width: 1.375rem; height: 1.375rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.parar .sigue, .parar.parada .pausa { display: none; }
+.parar.parada .sigue { display: block; }
+.tramo { padding-block: clamp(4.5rem, 10vw, 9rem); }
+.tramo > .titulo { margin-bottom: clamp(2.5rem, 5vw, 4.5rem); }
+.provisional { min-height: 60svh; display: grid; align-content: center; justify-items: start; gap: var(--e-4); }
+
+.pie { border-top: 1px solid var(--linea); padding: clamp(4.5rem, 10vw, 9rem) var(--margen) var(--e-4); overflow: clip; }
+.pie-contacto { position: relative; display: grid; gap: var(--e-7) var(--e-6); align-items: end; }
+.pie-titular { font-size: clamp(2.75rem, min(11.6vw, 9.2rem), 9.2rem); font-weight: 400; line-height: 1; letter-spacing: -.045em; width: fit-content; }
+.pie-titular > span, .pie-titular .tono { display: block; color: var(--tinta-2); }
+.pie .entrada { margin-block: var(--e-4) var(--e-6); }
+.pie-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-5) var(--e-6); }
+.pie-correo { color: var(--tinta); font-size: clamp(1.25rem, 3.2vw, 2.75rem); line-height: 1.2; letter-spacing: -.03em; text-decoration: none; display: inline-flex; align-items: center; min-height: var(--toque); padding-block: .4em; border-bottom: 2px solid var(--control); transition: border-color var(--m-rapido), color var(--m-rapido); }
+.pie-correo:hover { color: var(--violeta); border-color: var(--violeta); }
+.insignia { width: 10rem; height: 10rem; padding: 0; border-radius: 50%; flex: none; }
+.insignia:focus-visible { border-radius: 50%; }
+.insignia .boton-texto, .insignia { position: relative; }
+.insignia-aro { width: 100%; height: 100%; overflow: visible; }
+.insignia-aro path { fill: none; }
+.insignia-aro text { fill: currentColor; font-size: 14.5px; font-weight: 600; }
+.insignia-flecha { position: absolute; inset: 0; margin: auto; width: 2.75rem; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.pie-jota { position: absolute; right: 0; bottom: 0; height: 10rem; width: auto; overflow: visible; }
+.pie-columnas { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e-6) var(--canal); margin-top: clamp(4rem, 8vw, 8rem); padding-top: var(--e-5); border-top: 1px solid var(--linea); }
+.pie-columnas > :last-child { grid-column: 1 / -1; }
+.pie-columnas h3 { font-weight: 400; margin-bottom: var(--e-2); }
+.pie-columnas .apoyo { max-width: 34ch; margin-bottom: var(--e-3); }
+.rueda { display: inline-flex; align-items: center; min-height: var(--toque); color: var(--tinta); font-size: var(--t-entrada); letter-spacing: -.015em; line-height: 1.4; text-decoration: none; overflow: hidden; }
+.rueda span { display: block; text-shadow: 0 2.75rem var(--violeta); transition: transform var(--m-medio) var(--curva-salida); }
+.rueda:is(:hover, :focus-visible) span { transform: translateY(-2.75rem); }
+.pie-nombre { display: flex; flex-direction: column; gap: 1.5vw; margin-top: clamp(4rem, 9vw, 9rem); }
+.pie-nombre svg { flex: 1 1 0; min-width: 0; width: 100%; height: auto; overflow: visible; }
+.subir { position: fixed; z-index: 10; right: var(--margen); bottom: var(--e-4); display: grid; place-items: center; width: 3.25rem; height: 3.25rem; border-radius: 50%; background: var(--tinta); color: var(--papel); box-shadow: 0 0 0 2px var(--papel); visibility: hidden; opacity: 0; transform: translateY(1rem); transition: transform var(--m-medio) var(--curva-salida), opacity var(--m-rapido), visibility var(--m-rapido); }
+.subir.visible { visibility: visible; opacity: 1; transform: none; }
+html:not(.con-js) .subir { visibility: visible; opacity: 1; transform: none; }
+.subir.visible.sobre-indice { transform: translateY(-4.25rem); }
+.subir:hover { background: var(--tinta-2); }
+.subir:focus-visible { border-radius: 50%; }
+.subir svg { width: 1.5rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.con-js .pie-legal { padding-right: 4.5rem; }
+.pie-legal { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 var(--e-5); margin-top: clamp(2rem, 4vw, 4rem); }
+.pie-legal a { display: inline-flex; align-items: center; min-height: var(--toque); color: inherit; text-underline-offset: .2em; }
+
+@media (min-width: 48rem) {
+  .pie-contacto { grid-template-columns: minmax(0, 1fr) auto; }
+  .pie-titular { font-size: min(9.4vw, 9.2rem); }
+  .pie-jota { position: static; width: clamp(9rem, 24vw, 22rem); height: auto; }
+  .pie-columnas { grid-template-columns: repeat(3, 1fr); }
+  .pie-columnas > :last-child { grid-column: auto; }
+  .pie-nombre { flex-direction: row; gap: 4vw; }
+}

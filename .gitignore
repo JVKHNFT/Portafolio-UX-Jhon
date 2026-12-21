@@ -1,0 +1,54 @@
+.DS_Store
+node_modules/
+.env*
+.vercel/
+
+# Documentos de trabajo: no se publican
+/doc/
+/material/
+/JVO Brand/
+/.claude/
+
+# Originales y archivos que la web no usa: se quedan en local
+/assets/img/Eiras Coffee/Home ahora.png
+/assets/img/Eiras Coffee/Producto1.png
+/assets/img/Eiras Coffee/home antes.png
+/assets/img/Eiras Coffee/pdp ahora.png
+/assets/img/Eiras Coffee/pdp antes.png
+/assets/img/FOC/250_PASTORORDONEZ.jpg
+/assets/img/FOC/PDP ahora mobile.png
+/assets/img/FOC/contenido1.jpg
+/assets/img/FOC/home ahora mobile.png
+/assets/img/FOC/home antes mobile.png
+/assets/img/FOC/home antes pc.png
+/assets/img/FOC/icon foc 1.png
+/assets/img/FOC/icon foc 3.png
+/assets/img/FOC/icon foc molido.png
+/assets/img/FOC/main logo.avif
+/assets/img/Go Jabu/JABU-LOGO-1 1.webp
+/assets/img/Imagen Jhon.JPG
+/assets/img/Kissaten/icon main.webp
+/assets/img/Kissaten/logo main.webp
+/assets/img/Servipag Design System Images/Main Logo SP.svg
+/assets/img/Servipag Design System Images/System Design-Portal.webp
+/assets/img/Sublime Local/Sublime Local Main.webp
+/assets/img/Sublime.zip
+/assets/img/The Fix/PDP the fix antes.webp
+/assets/img/The Fix/PDP the fix despues.webp
+/assets/img/The Fix/home the fix antes.webp
+/assets/img/The Fix/home the fix despues.webp
+/assets/img/Tostado/icono_logo.webp
+/assets/img/Yes Coffee/Main Banner YC.webp
+/assets/img/bash-seguridad.svg
+/assets/img/fullpag.svg
+/assets/img/go-jabu.svg
+/assets/img/go-viko-fondo.jpg
+/assets/img/go-viko.jpg
+/assets/img/imagenes-webp.zip
+/assets/img/servipag.svg
+/assets/img/tostado-fondo.jpg
+/assets/img/tostado.jpg
+/assets/logo/logo-blanco.svg
+/assets/logo/logo-tinta.svg
+/assets/logo/logo.svg
+/assets/img/New silueta.webp

@@ -1,0 +1,43 @@
+.viaje-escena { width: min(100% - 2 * var(--margen), var(--ancho)); margin-inline: auto; padding-block: clamp(4.5rem, 10vw, 9rem); }
+.viaje .titulo { margin-bottom: clamp(2.5rem, 5vw, 4.5rem); }
+.etapas { display: grid; gap: var(--e-6) var(--canal); margin-bottom: var(--e-6); }
+.etapa { display: grid; gap: var(--e-2); align-content: start; justify-items: start; }
+.etapa h3 { font-size: var(--t-apartado); font-weight: 700; line-height: 1.25; text-wrap: balance; }
+.etapa-fecha { font-size: var(--t-entrada); font-variant-numeric: tabular-nums; }
+.etapa-enlaces { display: flex; flex-wrap: wrap; gap: 0 var(--e-4); }
+.etapa-enlaces a, .viaje-todo { display: inline-flex; align-items: center; min-height: var(--toque); }
+.viaje-fija { height: calc(100lvh - var(--cabecera) + 3 * 90svh); }
+.viaje-fija .viaje-escena { position: sticky; top: var(--cabecera); height: calc(100lvh - var(--cabecera)); overflow: clip; width: auto; margin: 0; padding: clamp(.5rem, 2svh, 1.5rem) max(var(--margen), (100% - var(--ancho)) / 2) calc(100lvh - 100svh + 1.5rem);
+  display: grid; grid-template: "titulo titulo" auto "lado lado" minmax(7.25rem, 3fr) "via vista" minmax(0, 8fr) "via todo" auto / 1.5rem minmax(0, 1fr); gap: 0 var(--e-3); }
+.viaje-fija .titulo { grid-area: titulo; position: relative; z-index: 2; margin: 0; font-size: var(--t-seccion); line-height: 1.15; }
+.viaje-fija .parar { grid-area: lado; z-index: 2; align-self: end; justify-self: end; }
+.viaje-lado { grid-area: lado; position: relative; display: flex; flex-direction: column; justify-content: center; min-width: 0; }
+.viaje-lluvia { position: absolute; pointer-events: none; }
+.viaje-anio { position: relative; display: flex; width: fit-content; font-size: clamp(4rem, min(22vw, 12svh), 8rem); line-height: 1; letter-spacing: 0; margin-left: -.04em; }
+.viaje-cifra { display: block; width: .62em; height: 1em; overflow: clip; text-align: center; }
+.viaje-cifra span { display: block; height: 1em; }
+.viaje-donde { position: relative; width: fit-content; margin-top: var(--e-1); font-size: var(--t-apoyo); color: var(--tinta-2); }
+.viaje-via { grid-area: via; position: relative; justify-self: center; width: 2px; margin-block: var(--e-3) var(--e-2); background: var(--linea); }
+.viaje-hecho { position: absolute; inset: 0; background: var(--violeta); transform-origin: top; transform: scaleY(0); }
+.viaje-cursor { position: absolute; inset: 0; }
+.viaje-cursor svg { display: block; width: 1.5rem; max-width: none; margin-left: calc(1px - .75rem); }
+.viaje-fija .viaje-vista { grid-area: vista; min-height: 0; overflow: clip; }
+.viaje-fija .etapas { display: block; height: 100%; margin: 0; }
+.viaje-fija .etapas li { height: 100%; display: flex; flex-direction: column; justify-content: center; }
+.viaje-fija .etapa { gap: clamp(.375rem, 1.2svh, 1rem); max-width: 40rem; }
+.viaje-fija .etapa h3 { font-size: clamp(1.5rem, 1.1rem + 2vw, 3rem); font-weight: 400; line-height: 1.1; letter-spacing: -.02em; }
+.viaje-fija .viaje-todo { grid-area: todo; justify-self: start; }
+@media (max-width: 47.99rem) {
+  .viaje-fija .titulo span { font-size: var(--t-texto); letter-spacing: -.01em; margin-top: var(--e-1); }
+  .viaje-fija .etapa-texto { font-size: 1.0625rem; line-height: 1.45; }
+  .viaje-fija .etapa .apoyo { font-size: .9375rem; line-height: 1.45; }
+}
+@media (min-width: 48rem) {
+  .viaje-fija .viaje-escena { grid-template: "titulo titulo titulo" auto "lado via vista" minmax(0, 1fr) "lado via todo" auto / minmax(0, 5fr) 1.5rem minmax(0, 7fr); gap: 0 clamp(1.5rem, 3vw, 3rem); }
+  .viaje-fija .parar { justify-self: start; }
+  .viaje-anio { font-size: clamp(5rem, min(13vw, 30svh), 12rem); }
+  .viaje-donde { font-size: var(--t-entrada); }
+  .viaje-via { margin-top: var(--e-5); }
+  .viaje-fija .etapa-texto { font-size: var(--t-entrada); }
+}
+@media (min-width: 48rem) { .etapas { grid-template-columns: repeat(3, 1fr); } }

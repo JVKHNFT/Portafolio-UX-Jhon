@@ -1,0 +1,43 @@
+.fases { position: relative; z-index: 1; width: calc(100% - 2 * var(--margen)); margin-inline: auto; padding-block: clamp(3rem, 8vw, 6rem) clamp(4.5rem, 10vw, 9rem); }
+.fases-paneles { display: grid; gap: clamp(4rem, 12vw, 6rem); }
+.fase-texto h2 { display: flex; align-items: center; gap: .4em; font-size: var(--t-titulo); font-weight: 400; line-height: 1.15; letter-spacing: -.03em; }
+.fase-numero { display: grid; place-items: center; flex: none; width: 1.5em; height: 1.5em; border-radius: 50%; background: var(--fondo); color: var(--letra); font-size: .62em; letter-spacing: 0; }
+.fase-cuerpo > div { display: grid; gap: var(--e-3); padding-block: var(--e-3) var(--e-5); max-width: 44ch; }
+.fase-salida { color: var(--tinta); font-weight: 700; }
+.fase-salida span { display: block; font-weight: 400; font-size: var(--t-apoyo); color: var(--tinta-2); }
+.fase-lila, [data-fondo="lila"] { --fondo: var(--lila); --letra: var(--tinta); }
+.fase-papel, [data-fondo="papel"] { --fondo: var(--papel-2); --letra: var(--tinta); }
+.fase-tinta, [data-fondo="tinta"] { --fondo: var(--tinta); --letra: var(--papel); }
+.fase-violeta, [data-fondo="violeta"] { --fondo: var(--violeta); --letra: var(--papel); }
+
+.fase-panel { display: grid; align-content: space-evenly; gap: clamp(3rem, 7vw, 5rem); padding: clamp(2rem, 6vw, 5rem) clamp(1.25rem, 5vw, 5rem); border-radius: var(--r-imagen); background: var(--fondo); color: var(--letra); }
+.rama { position: relative; display: grid; gap: var(--e-4); }
+.rama-nombre { display: grid; place-items: center; width: 8.5rem; height: 8.5rem; padding: .75rem; border: 3px solid; border-radius: 50%; font-size: 1.125rem; font-weight: 700; line-height: 1.25; text-align: center; }
+.rama ul { display: grid; margin-left: 5.75rem; }
+.rama li { padding-block: .8rem .5rem; border-bottom: 1.5px solid; font-size: var(--t-texto); line-height: 1.35; }
+.rama svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.rama path { fill: none; stroke: currentColor; stroke-width: 1.5; }
+@media (min-width: 40rem) {
+  .rama { grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: clamp(3.5rem, 9vw, 9rem); }
+  .rama-nombre { width: 10rem; height: 10rem; }
+  .rama ul { margin: 0; max-width: 24rem; }
+  .rama:nth-child(even) { margin-left: clamp(0rem, 8vw, 8rem); }
+}
+
+.fases-indice { display: none; }
+.con-indice { display: grid; grid-template-columns: clamp(19rem, 27vw, 25rem) minmax(0, 1fr); gap: clamp(1.5rem, 3vw, 3rem); align-items: start; padding-top: calc(var(--cabecera) + var(--e-3)); }
+.con-indice .fases-indice { display: block; position: sticky; top: calc(var(--cabecera) + var(--e-3)); border: 1px solid var(--linea); border-radius: var(--r-imagen); background: var(--papel); overflow: hidden; }
+.con-indice .fases-paneles { gap: var(--canal); }
+.con-indice .fase-panel { min-height: calc(100svh - var(--cabecera) - 2 * var(--e-3)); }
+.fases-indice .fase-texto + .fase-texto { border-top: 1px solid var(--linea); }
+.fases-indice h2 { font-size: 1rem; }
+.fases-indice h2 button { display: flex; align-items: center; gap: .6em; width: 100%; min-height: 3.25rem; padding: .5rem var(--e-4); border: 0; background: none; font-size: 1.125rem; line-height: 1.2; letter-spacing: -.02em; text-align: left; cursor: pointer; transition: font-size var(--m-medio) var(--curva-salida), padding var(--m-medio) var(--curva-salida); }
+.fases-indice h2 button:hover { text-decoration: underline; text-decoration-color: var(--violeta); text-decoration-thickness: 2px; text-underline-offset: .2em; }
+.fases-indice h2 button:focus-visible { outline-offset: -4px; border-radius: var(--r-imagen); }
+.fases-indice .fase-numero { width: 1.9rem; height: 1.9rem; font-size: 1rem; }
+.fases-indice .abierta h2 button { font-size: 2rem; letter-spacing: -.035em; padding-top: var(--e-4); }
+.fases-indice .fase-cuerpo { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows var(--m-medio) var(--curva-salida), visibility var(--m-medio); }
+.fases-indice .abierta .fase-cuerpo { grid-template-rows: 1fr; visibility: visible; }
+.fases-indice .fase-cuerpo > div { min-height: 0; overflow: hidden; padding: 0 var(--e-4); gap: .75rem; font-size: 1.0625rem; line-height: 1.5; }
+.fases-indice .fase-cuerpo > div::after { content: ""; height: .5rem; }
+@media (prefers-reduced-motion: reduce) { .fases-indice * { transition: none !important; } }

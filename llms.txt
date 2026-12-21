@@ -20,12 +20,13 @@
 ## Páginas
 
 - [Contacto, Jhon Vivas, diseñador UX/UI](https://portafolio-ux-jhon.vercel.app/contacto/): Cuéntame qué necesitas: un puesto de diseño UX/UI, un proyecto nuevo o una pantalla que no funciona.
-- [Jhon Vivas, diseñador UX/UI en Madrid](https://portafolio-ux-jhon.vercel.app/): Portfolio de Jhon Vivas, diseñador UX/UI en Madrid. Casos de estudio de producto digital, sistemas de diseño y ecommerce en Shopify.
+- [Jhon Vivas, diseñador UX/UI y especialista en ecommerce en Madrid](https://portafolio-ux-jhon.vercel.app/): Diseñador UX/UI en Madrid especializado en ecommerce: tiendas online en Shopify, auditorías UX y sistemas de diseño, con 12 casos de estudio.
 - [Privacidad y cookies, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/privacidad/): Política de privacidad y cookies del portfolio de Jhon Vivas: no recoge datos personales ni usa cookies.
 - [Proceso, Jhon Vivas, diseñador UX/UI](https://portafolio-ux-jhon.vercel.app/proceso/): Cómo trabaja Jhon Vivas, diseñador UX/UI: Design Thinking en cinco fases, de entender a las personas a evaluar la solución.
 - [Proyectos de Jhon Vivas, diseñador UX/UI](https://portafolio-ux-jhon.vercel.app/proyectos/): Doce proyectos de UX/UI de Jhon Vivas: siete implementados y cinco conceptuales, de portales de pago a tiendas en Shopify.
+- [Servicios de diseño UX/UI y tiendas online en Shopify, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/servicios/): Diseño UX/UI para ecommerce en Madrid: diseño y desarrollo de tiendas online en Shopify, auditorías UX de tiendas y sistemas de diseño, con proyectos reales de cada servicio.
 - [Sistema de diseño, Jhon Vivas, diseñador UX/UI](https://portafolio-ux-jhon.vercel.app/sistema-de-diseno/): El sistema de diseño del portfolio de Jhon Vivas: principios, color, tipografía, espacio, movimiento, componentes y accesibilidad.
-- [Sobre mí, Jhon Vivas, diseñador UX/UI](https://portafolio-ux-jhon.vercel.app/sobre-mi/): Soy Jhon Vivas, diseñador UX/UI en Madrid. Desde 2019 diseño webs y tiendas online; hoy, producto digital y tiendas en Shopify.
+- [Sobre mí, Jhon Vivas, diseñador UX/UI](https://portafolio-ux-jhon.vercel.app/sobre-mi/): Soy Jhon Vivas, diseñador UX/UI en Madrid. Desde 2019 diseño webs y tiendas online; hoy, producto digital y tiendas online en Shopify.
 
 ## Proyectos (casos de estudio)
 
@@ -47,7 +48,7 @@
 > UX/UI and ecommerce designer based in Madrid, Spain. Researches, designs the interface and builds Shopify online stores. The whole site is also available in English.
 
 - [Contact, Jhon Vivas, UX/UI designer](https://portafolio-ux-jhon.vercel.app/en/contact/): Tell me what you need: a UX/UI design role, a new project or a screen that isn’t working.
-- [Jhon Vivas, UX/UI designer in Madrid](https://portafolio-ux-jhon.vercel.app/en/): Portfolio of Jhon Vivas, UX/UI designer in Madrid. Case studies in digital products, design systems and Shopify ecommerce.
+- [Jhon Vivas, UX/UI designer and ecommerce specialist in Madrid](https://portafolio-ux-jhon.vercel.app/en/): UX/UI designer in Madrid specialising in ecommerce: Shopify online stores, UX audits and design systems, with 12 case studies.
 - [Privacy and cookies, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/privacy/): Privacy and cookie policy for Jhon Vivas’s portfolio: it collects no personal data and uses no cookies.
 - [Process, Jhon Vivas, UX/UI designer](https://portafolio-ux-jhon.vercel.app/en/process/): How Jhon Vivas, UX/UI designer, works: Design Thinking in five phases, from understanding people to testing the solution.
 - [BASH Seguridad, website redesign, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/projects/bash-seguridad/): Website redesign for BASH Seguridad, a Chilean security systems company: a menu organised by business line, an always-visible search bar and a homepage for desktop and mobile, designed in Figma.
@@ -63,5 +64,6 @@
 - [Sublime Local, Shopify store design and development, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/projects/sublime-local/): Shopify design and development of the ecommerce store for Sublime Local, a Colombian brand of granolas and jams: homepage, catalogue and checkout, on desktop and mobile.
 - [The Fix, audit and redesign, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/projects/the-fix/): UX audit and redesign of the store for The Fix Coffee Roasters, specialty coffee roasters in Madrid: homepage, collection and product page.
 - [Tostado, homepage and product page redesign, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/projects/tostado/): UX audit and a homepage and product page proposal for Tostado, a Latin American specialty coffee roaster, on Shopify. Concept project, 2026.
+- [UX/UI design and Shopify online store services, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/services/): UX/UI design for ecommerce in Madrid: Shopify online store design and development, UX audits of online stores and design systems, with real projects for each service.
 - [Design system, Jhon Vivas, UX/UI designer](https://portafolio-ux-jhon.vercel.app/en/design-system/): The design system behind Jhon Vivas’s portfolio: principles, colour, typography, spacing, motion, components and accessibility.
-- [About, Jhon Vivas, UX/UI designer](https://portafolio-ux-jhon.vercel.app/en/about/): I’m Jhon Vivas, a UX/UI designer in Madrid. I’ve designed websites and online stores since 2019; today, digital products and Shopify stores.
+- [About, Jhon Vivas, UX/UI designer](https://portafolio-ux-jhon.vercel.app/en/about/): I’m Jhon Vivas, a UX/UI designer in Madrid. I’ve designed websites and online stores since 2019; today, digital products and Shopify online stores.

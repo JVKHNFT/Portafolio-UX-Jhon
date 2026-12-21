@@ -89,6 +89,7 @@
 .hago-titular { font-size: clamp(2.75rem, min(11.6vw, 9.2rem), 9.2rem); font-weight: 400; line-height: 1; letter-spacing: -.045em; }
 .hago-titular .tono { color: var(--tinta-2); }
 .hago-intro { display: grid; justify-items: start; gap: var(--e-4); margin-top: var(--e-5); }
+.hago-acciones { display: flex; flex-wrap: wrap; gap: var(--e-3); }
 .con-seleccion { position: relative; }
 .seleccion { position: absolute; z-index: 1; inset: .02em -.04em; background: var(--lila); pointer-events: none; }
 .hago-texto .seleccion { inset: 0; }

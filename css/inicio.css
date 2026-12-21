@@ -12,7 +12,6 @@
 .presentacion > .isotipo { order: 1; flex: 1 1 0; min-height: 0; width: auto; max-height: 34rem; margin-block: auto; align-self: flex-end; }
 .presentacion .entrada { order: 2; }
 .presentacion .boton { order: 3; align-self: flex-start; }
-#contenido { overflow-x: clip; }
 .presentacion { position: relative; }
 .presentacion .parar { position: absolute; left: 0; z-index: 1; }
 .nube { position: absolute; z-index: 1; pointer-events: none; }

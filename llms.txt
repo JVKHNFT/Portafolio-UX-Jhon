@@ -21,7 +21,7 @@
 
 - [Contacto, Jhon Vivas, diseñador UX/UI](https://portafolio-ux-jhon.vercel.app/contacto/): Cuéntame qué necesitas: un puesto de diseño UX/UI, un proyecto nuevo o una pantalla que no funciona.
 - [Jhon Vivas, diseñador UX/UI y especialista en ecommerce en Madrid](https://portafolio-ux-jhon.vercel.app/): Diseñador UX/UI en Madrid especializado en ecommerce: tiendas online en Shopify, auditorías UX y sistemas de diseño, con 12 casos de estudio.
-- [Privacidad y cookies, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/privacidad/): Política de privacidad y cookies del portfolio de Jhon Vivas: no recoge datos personales ni usa cookies.
+- [Privacidad y cookies, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/privacidad/): Política de privacidad y cookies del portfolio de Jhon Vivas: sin cookies ni publicidad, con estadísticas de visitas anónimas.
 - [Proceso, Jhon Vivas, diseñador UX/UI](https://portafolio-ux-jhon.vercel.app/proceso/): Cómo trabaja Jhon Vivas, diseñador UX/UI: Design Thinking en cinco fases, de entender a las personas a evaluar la solución.
 - [Proyectos de Jhon Vivas, diseñador UX/UI](https://portafolio-ux-jhon.vercel.app/proyectos/): Doce proyectos de UX/UI de Jhon Vivas: siete implementados y cinco conceptuales, de portales de pago a tiendas en Shopify.
 - [Servicios de diseño UX/UI y tiendas online en Shopify, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/servicios/): Diseño UX/UI para ecommerce en Madrid: diseño y desarrollo de tiendas online en Shopify, auditorías UX de tiendas y sistemas de diseño, con proyectos reales de cada servicio.
@@ -49,7 +49,7 @@
 
 - [Contact, Jhon Vivas, UX/UI designer](https://portafolio-ux-jhon.vercel.app/en/contact/): Tell me what you need: a UX/UI design role, a new project or a screen that isn’t working.
 - [Jhon Vivas, UX/UI designer and ecommerce specialist in Madrid](https://portafolio-ux-jhon.vercel.app/en/): UX/UI designer in Madrid specialising in ecommerce: Shopify online stores, UX audits and design systems, with 12 case studies.
-- [Privacy and cookies, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/privacy/): Privacy and cookie policy for Jhon Vivas’s portfolio: it collects no personal data and uses no cookies.
+- [Privacy and cookies, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/privacy/): Privacy and cookie policy for Jhon Vivas’s portfolio: no cookies or advertising, with anonymous visit statistics.
 - [Process, Jhon Vivas, UX/UI designer](https://portafolio-ux-jhon.vercel.app/en/process/): How Jhon Vivas, UX/UI designer, works: Design Thinking in five phases, from understanding people to testing the solution.
 - [BASH Seguridad, website redesign, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/projects/bash-seguridad/): Website redesign for BASH Seguridad, a Chilean security systems company: a menu organised by business line, an always-visible search bar and a homepage for desktop and mobile, designed in Figma.
 - [Eira’s Coffee, audit and redesign, Jhon Vivas](https://portafolio-ux-jhon.vercel.app/en/projects/eiras-coffee/): UX audit, brand guide and a homepage and product page proposal for Eira’s Coffee, a Barcelona roaster with a tarot card for each coffee. Concept project, 2026.

@@ -1,0 +1,12 @@
+.error { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(1rem, 4svh, 3rem); min-height: 100svh; margin-top: calc(-1 * var(--cabecera)); padding: calc(var(--cabecera) + var(--e-3)) var(--margen) var(--e-5); overflow: hidden; }
+.error-cifra { font-size: min(50vw, 62svh); font-weight: 700; line-height: .8; letter-spacing: 0; white-space: nowrap; color: var(--tinta); }
+.error-cifra b { color: var(--violeta); font-weight: inherit; }
+.error-lienzo { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.error-acciones { position: relative; z-index: 1; display: flex; align-items: center; gap: var(--e-3); }
+.error .parar[hidden] { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .con-js .error-cifra { opacity: 0; animation: error-mostrar 0s 4s forwards; }
+  .con-js .error.viva .error-cifra { animation: none; }
+  .con-js .error.quieta .error-cifra { opacity: 1; animation: none; }
+}
+@keyframes error-mostrar { to { opacity: 1; } }
